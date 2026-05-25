@@ -1,0 +1,4 @@
+npm init -y
+npm i fastify @fastify/websocket @fastify/cors
+npm i -D typescript @types/node tsx
+npx tsc --init
